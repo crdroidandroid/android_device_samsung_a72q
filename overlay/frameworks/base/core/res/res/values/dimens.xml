@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Leave room below the centered camera cutout for the collapsed Dynamic Island. -->
+    <dimen name="status_bar_height_default">40dp</dimen>
+</resources>
